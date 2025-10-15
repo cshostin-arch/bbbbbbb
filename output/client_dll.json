@@ -1,0 +1,776 @@
+{
+  "client.dll": {
+    "classes": {
+      "CClientAlphaProperty": {
+        "fields": {
+          "m_bAlphaOverride": 0,
+          "m_bShadowAlphaOverride": 0,
+          "m_flFadeScale": 28,
+          "m_flRenderFxDuration": 36,
+          "m_flRenderFxStartTime": 32,
+          "m_nAlpha": 19,
+          "m_nDesyncOffset": 20,
+          "m_nDistFadeEnd": 26,
+          "m_nDistFadeStart": 24,
+          "m_nRenderFX": 16,
+          "m_nRenderMode": 17,
+          "m_nReserved": 0,
+          "m_nReserved2": 22
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CCompositeMaterialEditorDoc": {
+        "fields": {
+          "m_KVthumbnail": 40,
+          "m_Points": 16,
+          "m_nVersion": 8
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CFlashlightEffect": {
+        "fields": {
+          "m_FlashlightTexture": 96,
+          "m_MuzzleFlashTexture": 104,
+          "m_bCastsShadows": 88,
+          "m_bIsOn": 16,
+          "m_bMuzzleFlashEnabled": 32,
+          "m_flCurrentPullBackDist": 92,
+          "m_flFarZ": 80,
+          "m_flFov": 76,
+          "m_flLinearAtten": 84,
+          "m_flMuzzleFlashBrightness": 36,
+          "m_quatMuzzleFlashOrientation": 48,
+          "m_textureName": 112,
+          "m_vecMuzzleFlashOrigin": 64
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CGlobalLightBase": {
+        "fields": {
+          "m_AmbientColor1": 110,
+          "m_AmbientColor2": 114,
+          "m_AmbientColor3": 118,
+          "m_AmbientDirection": 56,
+          "m_InspectorSpecularDirection": 80,
+          "m_LightColor": 106,
+          "m_ShadowDirection": 44,
+          "m_SpecularColor": 100,
+          "m_SpecularDirection": 68,
+          "m_SpotLightAngles": 32,
+          "m_SpotLightOrigin": 20,
+          "m_ViewAngles": 224,
+          "m_ViewOrigin": 212,
+          "m_WorldPoints": 240,
+          "m_bBackgroundClearNotRequired": 142,
+          "m_bEnableSeparateSkyboxFog": 196,
+          "m_bEnableShadows": 140,
+          "m_bEnabled": 105,
+          "m_bOldEnableShadows": 141,
+          "m_bSpotLight": 16,
+          "m_bStartDisabled": 104,
+          "m_flAmbientScale1": 176,
+          "m_flAmbientScale2": 180,
+          "m_flCloud1Direction": 152,
+          "m_flCloud1Speed": 148,
+          "m_flCloud2Direction": 160,
+          "m_flCloud2Speed": 156,
+          "m_flCloudScale": 144,
+          "m_flFOV": 128,
+          "m_flFarZ": 136,
+          "m_flFoWDarkness": 192,
+          "m_flGroundScale": 184,
+          "m_flLightScale": 188,
+          "m_flNearZ": 132,
+          "m_flSpecularIndependence": 96,
+          "m_flSpecularPower": 92,
+          "m_flSunDistance": 124,
+          "m_flViewFoV": 236,
+          "m_hEnvSky": 1212,
+          "m_hEnvWind": 1208,
+          "m_vFogOffsetLayer0": 1192,
+          "m_vFogOffsetLayer1": 1200,
+          "m_vFowColor": 200
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CInterpolatedValue": {
+        "fields": {
+          "m_flEndTime": 4,
+          "m_flEndValue": 12,
+          "m_flStartTime": 0,
+          "m_flStartValue": 8,
+          "m_nInterpType": 16
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CInventoryImageData": {
+        "fields": {
+          "inventory_image_data": 16,
+          "m_nNodeType": 0,
+          "name": 8
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataOutlinerDetailExpr",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataOverlayType",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataPreviewWidget",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataOutlinerLeafNameFn",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataOutlinerLeafColorFn",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataOutlinerLeafDetailFn",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataVirtualNodeFactoryFn",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataPreLoadFixupFn",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataPostSaveFixupFn",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CNmEventConsumerHudModelArmsAttributes": {
+        "fields": {},
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CPlayerSprayDecalRenderHelper": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "C_CSGO_PreviewPlayer_GraphController": {
+        "fields": {
+          "m_bCT": 888,
+          "m_nTeamPreviewRandom": 776,
+          "m_pszCharacterMode": 616,
+          "m_pszEndOfMatchCelebration": 736,
+          "m_pszTeamPreviewPosition": 696,
+          "m_pszTeamPreviewVariant": 656,
+          "m_pszWeaponState": 808,
+          "m_pszWeaponType": 848
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "C_Chicken_GraphController": {
+        "fields": {
+          "m_paramActivity": 616,
+          "m_paramEndActivityImmediately": 656,
+          "m_paramSnapToSquatting": 688,
+          "m_sActivityFinished": 720
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "C_CommandContext": {
+        "fields": {
+          "command_number": 160,
+          "needsprocessing": 0
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "C_IronSightController": {
+        "fields": {
+          "m_angDeltaAverage": 48,
+          "m_angViewLast": 144,
+          "m_bIronSightAvailable": 16,
+          "m_flFiringInaccuracyExtraWidthMultiplier": 164,
+          "m_flInterpolationLastUpdated": 44,
+          "m_flIronSightAmount": 20,
+          "m_flIronSightAmountBiased": 28,
+          "m_flIronSightAmountBiased_Interpolated": 40,
+          "m_flIronSightAmountGained": 24,
+          "m_flIronSightAmountGained_Interpolated": 36,
+          "m_flIronSightAmount_Interpolated": 32,
+          "m_flSpeedRatio": 168,
+          "m_vecDotCoords": 156
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CompMatMutatorCondition_t": {
+        "fields": {
+          "m_bPassWhenTrue": 32,
+          "m_nMutatorCondition": 0,
+          "m_strMutatorConditionContainerName": 8,
+          "m_strMutatorConditionContainerVarName": 16,
+          "m_strMutatorConditionContainerVarValue": 24
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyElementNameFn",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CompMatPropertyMutator_t": {
+        "fields": {
+          "m_bCaptureInRenderDoc": 785,
+          "m_bEnabled": 0,
+          "m_bIsScratchTarget": 772,
+          "m_bSplatDebugInfo": 784,
+          "m_colDrawText_Color": 872,
+          "m_nMutatorCommandType": 4,
+          "m_nResolution": 768,
+          "m_nSetValue_Value": 104,
+          "m_strCompressionFormat": 776,
+          "m_strCopyKeysWithSuffix_FindSuffix": 88,
+          "m_strCopyKeysWithSuffix_InputContainerSrc": 80,
+          "m_strCopyKeysWithSuffix_ReplaceSuffix": 96,
+          "m_strCopyMatchingKeys_InputContainerSrc": 72,
+          "m_strCopyProperty_InputContainerProperty": 24,
+          "m_strCopyProperty_InputContainerSrc": 16,
+          "m_strCopyProperty_TargetProperty": 32,
+          "m_strDrawText_Font": 880,
+          "m_strDrawText_InputContainerProperty": 856,
+          "m_strDrawText_InputContainerSrc": 848,
+          "m_strGenerateTexture_InitialContainer": 760,
+          "m_strGenerateTexture_TargetParam": 752,
+          "m_strInitWith_Container": 8,
+          "m_strPopInputQueue_Container": 840,
+          "m_strRandomRollInputVars_SeedInputVar": 40,
+          "m_vecConditionalMutators": 816,
+          "m_vecConditions": 888,
+          "m_vecDrawText_Position": 864,
+          "m_vecRandomRollInputVars_InputVarsToRoll": 48,
+          "m_vecTexGenInstructions": 792
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyElementNameFn",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CompositeMaterialAssemblyProcedure_t": {
+        "fields": {
+          "m_vecCompMatIncludes": 0,
+          "m_vecCompositeInputContainers": 48,
+          "m_vecMatchFilters": 24,
+          "m_vecPropertyMutators": 72
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyElementNameFn",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CompositeMaterialEditorPoint_t": {
+        "fields": {
+          "m_ChildModelName": 256,
+          "m_KVModelStateChoices": 232,
+          "m_ModelName": 0,
+          "m_bEnableChildModel": 248,
+          "m_flCycle": 228,
+          "m_nSequenceIndex": 224,
+          "m_vecCompositeMaterialAssemblyProcedures": 480,
+          "m_vecCompositeMaterials": 504
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CompositeMaterialInputContainer_t": {
+        "fields": {
+          "m_bEnabled": 0,
+          "m_bExposeExternally": 280,
+          "m_nCompositeMaterialInputContainerSourceType": 4,
+          "m_strAlias": 240,
+          "m_strAttrName": 232,
+          "m_strAttrNameForVar": 272,
+          "m_strSpecificContainerMaterial": 8,
+          "m_vecLooseVariables": 248
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyElementNameFn",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CompositeMaterialInputLooseVariable_t": {
+        "fields": {
+          "m_bExposeExternally": 8,
+          "m_bExposedVariableIsFixedRange": 32,
+          "m_bHasFloatBounds": 88,
+          "m_bValueBoolean": 68,
+          "m_cValueColor4": 140,
+          "m_flValueFloatW": 128,
+          "m_flValueFloatW_Max": 136,
+          "m_flValueFloatW_Min": 132,
+          "m_flValueFloatX": 92,
+          "m_flValueFloatX_Max": 100,
+          "m_flValueFloatX_Min": 96,
+          "m_flValueFloatY": 104,
+          "m_flValueFloatY_Max": 112,
+          "m_flValueFloatY_Min": 108,
+          "m_flValueFloatZ": 116,
+          "m_flValueFloatZ_Max": 124,
+          "m_flValueFloatZ_Min": 120,
+          "m_nPanoramaRenderRes": 640,
+          "m_nTextureType": 616,
+          "m_nValueIntW": 84,
+          "m_nValueIntX": 72,
+          "m_nValueIntY": 76,
+          "m_nValueIntZ": 80,
+          "m_nValueSystemVar": 144,
+          "m_nVariableType": 64,
+          "m_strExposedFriendlyGroupName": 24,
+          "m_strExposedFriendlyName": 16,
+          "m_strExposedHiddenWhenTrue": 48,
+          "m_strExposedValueList": 56,
+          "m_strExposedVisibleWhenTrue": 40,
+          "m_strName": 0,
+          "m_strPanoramaPanelPath": 632,
+          "m_strResourceMaterial": 152,
+          "m_strString": 624,
+          "m_strTextureCompilationVtexTemplate": 608,
+          "m_strTextureContentAssetPath": 376,
+          "m_strTextureRuntimeResourcePath": 384
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyElementNameFn",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CompositeMaterialMatchFilter_t": {
+        "fields": {
+          "m_bPassWhenTrue": 24,
+          "m_nCompositeMaterialMatchFilterType": 0,
+          "m_strMatchFilter": 8,
+          "m_strMatchValue": 16
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyElementNameFn",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "CompositeMaterial_t": {
+        "fields": {
+          "m_FinalKVs": 88,
+          "m_PreGenerationKVs": 24,
+          "m_TargetKVs": 8,
+          "m_vecGeneratedTextures": 128
+        },
+        "metadata": [
+          {
+            "name": "MPropertyElementNameFn",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "GeneratedTextureHandle_t": {
+        "fields": {
+          "m_strBitmapName": 0
+        },
+        "metadata": [
+          {
+            "name": "MPropertyElementNameFn",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "IClientAlphaProperty": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "PF_BIAS_TYPE_STANDARD": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "PF_INPUT_MODE_CLAMPED": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "PF_MAP_TYPE_DIRECT": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "PF_NOISE_MODIFIER_NONE": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "PF_NOISE_TURB_NONE": {
+        "fields": {
+          "": 1162890561,
+          "\u0001\u0004": 35,
+          "\u0003\u0003": -115404240,
+          "\u0010�~2�": -109117424,
+          "0\u001e{m�": -109117424,
+          "0Q�l�": -1727442943,
+          "8<|t�": -109117424,
+          "DDDDUUUUDDDDUUUU����": 1,
+          "look_down_eye": 837122752,
+          "� 1v�": -1724090832,
+          "�e�\u0007 \u0005": 4,
+          "�i�\u0007 \u0005": 4,
+          "�z�1!\u0005": 714462960
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "PF_NOISE_TYPE_PERLIN": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "PF_RANDOM_MODE_CONSTANT": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "PF_ROUND_TYPE_NEAREST": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "PF_TYPE_LITERAL": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "TimedEvent": {
+        "fields": {
+          "m_TimeBetweenEvents": 0,
+          "m_fNextEvent": 4
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "_": {
+        "fields": {
+          "": -1721383344,
+          "\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642474048,
+          "\u0010�y&�": -1721384448,
+          " (Foil) | Cologne 2016": -1642485408,
+          " 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642473408,
+          " at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642484896,
+          " players and organizations.": -1642473664,
+          " the proceeds from the sale of this sticker support the included players and organizations.": -1642473728,
+          "%t": -1642323712,
+          "0% of the proceeds from the sale of this sticker support the included players and organizations.": -1642474560,
+          "0�6\u0001!\u0005": 0,
+          "1ve_foil": -1642473600,
+          "6_signature_gla1ve_foil": -1642473536,
+          "?\u0005i\t \u0005": 0,
+          "@SUH��H\u0001": 1983279872,
+          "Cologne 2016": 0,
+          "_desc_cologne2016_signature_device": -1642472896,
+          "_signature_gla1ve_gold": -1642473280,
+          "_signature_shox_gold": 0,
+          "assister_pawn": 1769173857,
+          "at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642484576,
+          "attack_tick_count": 1635021921,
+          "ature_rpk_foil": -1642477488,
+          "ayer Edouard Dubourdeaux playing for G2 Esports at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642474112,
+          "by professional player Nicolai Reedtz playing for Astralis at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": 0,
+          "cker support the included players and organizations.": 0,
+          "cologne2016_signature_k0nfig": -1642484768,
+          "damage_dir_x": 1634558308,
+          "dmg_health": 1600613732,
+          "ds from the sale of this sticker support the included players and organizations.": 0,
+          "e_rubino_gold": -1642485088,
+          "er Lukas Rossander playing for Astralis at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642473792,
+          "esc_cologne2016_signature_gla1ve_gold": -1642473216,
+          "fessional player Lukas Rossander playing for Astralis at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642473472,
+          "for G2 Esports at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": 0,
+          "gnature_gla1ve": -1642473856,
+          "graphed by professional player Lukas Rossander playing for Astralis at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642473152,
+          "hint_activator_caption": 1953393000,
+          "hint_flags": 1953393000,
+          "hint_name": 1953393000,
+          "hint_nooffscreen": 1953393000,
+          "hint_timeout": 1953393000,
+          "icker support the included players and organizations.": 0,
+          "ickerKit_desc_cologne2016_signature_k0nfig_foil": 0,
+          "ignitas at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": 0,
+          "inaccuracy_total": 1667329641,
+          "included players and organizations.": -1642473984,
+          "ino_foil": -1642485344,
+          "it_cologne2016_signature_device": -1642472960,
+          "ker support the included players and organizations.": -1642484512,
+          "lis at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642473088,
+          "logne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": 0,
+          "lon playing for G2 Esports at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642475760,
+          "luded players and organizations.": -1642485152,
+          "mithzz_gold": -1642474176,
+          "ne2016_signature_rubino_gold": -1642485024,
+          "no_scope": 1935634286,
+          "noscope": 1668509550,
+          "ogne 2016": 0,
+          "ogne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642475136,
+          "ologne2016_signature_k0nfig_foil": -1642484448,
+          "professional player Kristian Wienecke playing for Team Dignitas at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642484640,
+          "r Ruben Villarroel playing for Team Dignitas at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642485280,
+          "rB": -1642323200,
+          "re_msl_gold": 0,
+          "revenge": 1702258034,
+          "sc_cologne2016_signature_k0nfig": -1642484704,
+          "shoot_ang_z": 1869572211,
+          "shox | Cologne 2016": 0,
+          "sticker support the included players and organizations.": -1642473024,
+          "t the included players and organizations.": -1642473344,
+          "ture_gla1ve": -1642473920,
+          "type": 1701869940,
+          "userid_pawn": 1919251317,
+          "victim_pawn": 1952672118,
+          "weapon_fauxitemid": 1885431159,
+          "y professional player Ruben Villarroel playing for Team Dignitas at Cologne 2016.\n\n50% of the proceeds from the sale of this sticker support the included players and organizations.": -1642484960,
+          "ческая) |���� \u0005": 58,
+          "�\u0003�\u0004 \u0005": 0,
+          "�\u001d": 0,
+          "�0": 0,
+          "�7": 0,
+          "�I": -1642323520,
+          "�R�\u0001!\u0005": 1048281163,
+          "�U": -1642323776,
+          "�[": 0,
+          "�g": -1642322944,
+          "�s": 0,
+          "�w": -1642323072,
+          "����": -1642323136,
+          "����\u0007p": 0,
+          "����#X": -1642323392,
+          "����A/": -1642323264,
+          "����|]": -1642323456,
+          "�����N": -1642322880,
+          "�����P": -1642322816,
+          "�����Y": -1642323328,
+          "�����c": -1642323008,
+          "�����y": -1642327216,
+          "��������": 0,
+          "���������\u001a": -1642323648,
+          "���������u": -1642326064,
+          "������������r)": -1642323584
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "__Fl__": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "inv_image_camera_t": {
+        "fields": {
+          "angle": 0,
+          "fov": 12,
+          "orbit_distance": 48,
+          "target": 24,
+          "target_nudge": 36,
+          "zfar": 20,
+          "znear": 16
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "inv_image_data_t": {
+        "fields": {
+          "camera": 48,
+          "item": 16,
+          "light0": 156,
+          "light1": 188,
+          "lightfill": 128,
+          "lightsun": 100,
+          "map": 0
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "inv_image_item_t": {
+        "fields": {
+          "angle": 12,
+          "pose_sequence": 24,
+          "position": 0
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "inv_image_light_barn_t": {
+        "fields": {
+          "angle": 12,
+          "brightness": 24,
+          "color": 0,
+          "orbit_distance": 28
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "inv_image_light_fill_t": {
+        "fields": {
+          "angle": 12,
+          "brightness": 24,
+          "color": 0
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "inv_image_light_sun_t": {
+        "fields": {
+          "angle": 12,
+          "brightness": 24,
+          "color": 0
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "inv_image_map_t": {
+        "fields": {
+          "map_name": 0,
+          "map_rotation": 8
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      }
+    },
+    "enums": {
+      "___R_": {
+        "alignment": 3,
+        "members": {
+          "": -3963167670362316797
+        },
+        "type": "unknown"
+      },
+      "_____": {
+        "alignment": 215,
+        "members": {
+          "": 5639292059648,
+          "\u0002�f": -4294967296,
+          "\u0010�\u000f�\u001f": 140712473106480,
+          "\u0010�f": 1,
+          "9��@�\u0003": 1454953680473,
+          "L�e�D�M�C\u000f�\u001c\fM��I��H\u001c": 784918151137,
+          "�\u0003�f": 2135138153344,
+          "�Q": 254,
+          "��\u000f�\u001f": 441272239073,
+          "��F\u0016": 441272244433,
+          "���,�": 2135138153344,
+          "���R\u0001": 1454953700465
+        },
+        "type": "unknown"
+      }
+    }
+  }
+}
